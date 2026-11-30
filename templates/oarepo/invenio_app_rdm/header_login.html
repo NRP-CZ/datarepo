@@ -32,11 +32,11 @@
     {%- set plus_menu_items = current_menu.submenu('plus').children %}
     {%- if plus_menu_items %}
       <div
-        class="floating p-0 computer only"
+        class="floating p-0 computer only header-action-wrapper"
       >
         {%- for item in plus_menu_items if item.visible and item.url in ['/get-access', '/datasets/uploads/new'] %}
           <a
-            class="ui button icon large primary m-0"
+            class="ui button icon large primary m-0 header-action-button"
             role="button"
             href="{{ item.url }}"
           >
