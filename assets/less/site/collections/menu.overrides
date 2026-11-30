@@ -7,3 +7,9 @@
     vertical-align: 0.125em; // sits on the text baseline, top at cap height
   }
 }
+
+#invenio-nav .header-action-button.ui.button,
+#invenio-nav .header-action-wrapper {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
