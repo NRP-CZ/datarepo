@@ -3906,14 +3906,14 @@ wheels = [
 
 [[package]]
 name = "oarepo-app"
-version = "8.3.1"
+version = "8.3.2"
 source = { registry = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/simple" }
 dependencies = [
     { name = "json5" },
 ]
-sdist = { url = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/files/ef0a79cf57054a336606cd26234c84a7e0c1f2e1bafa8d7a0382b1028b47916d/oarepo_app-8.3.1.tar.gz", hash = "sha256:ef0a79cf57054a336606cd26234c84a7e0c1f2e1bafa8d7a0382b1028b47916d" }
+sdist = { url = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/files/48ad42009897b22511ca59d33c5b1e804c03042053b9728f3e0f378c599a388e/oarepo_app-8.3.2.tar.gz", hash = "sha256:48ad42009897b22511ca59d33c5b1e804c03042053b9728f3e0f378c599a388e" }
 wheels = [
-    { url = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/files/f60e2aaf95cbcb0d7e5f685ba120e262a0765ec239e530c7d4a331d2be0a8af1/oarepo_app-8.3.1-py3-none-any.whl", hash = "sha256:f60e2aaf95cbcb0d7e5f685ba120e262a0765ec239e530c7d4a331d2be0a8af1" },
+    { url = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/files/75d0dc7c6a0b5928d4105b015c43289a2d1663eef725096a42b572803120b18a/oarepo_app-8.3.2-py3-none-any.whl", hash = "sha256:75d0dc7c6a0b5928d4105b015c43289a2d1663eef725096a42b572803120b18a" },
 ]
 
 [package.optional-dependencies]
@@ -4007,7 +4007,7 @@ wheels = [
 
 [[package]]
 name = "oarepo-config"
-version = "3.1.0"
+version = "3.1.1"
 source = { registry = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/simple" }
 dependencies = [
     { name = "invenio-administration" },
@@ -4027,9 +4027,9 @@ dependencies = [
     { name = "invenio-vocabularies" },
     { name = "oarepo", extra = ["tests"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/db/f0/482fdac3a8e6f7ed1192a7f2bcd0cc54b710e75869d47905844fa322374b/oarepo_config-3.1.0.tar.gz", hash = "sha256:6d046d62af9665cf7fe35fe286dab9a06ad3745cd0b8d479764da1ebe3e97880", size = 55944, upload-time = "2026-11-26T16:39:34.864Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/ef/f949a600fdafc4c24f316b60ed55fd47dc551c982b1cf59d8376e2808139/oarepo_config-3.1.1.tar.gz", hash = "sha256:d2c030c6e8e7f2e9ed1244632681b5b825bc276d4022190a3a9a728241ea1ee9", size = 55967, upload-time = "2026-12-09T14:26:58.482Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/08/fc/7e6ac92c2844358f923d0e2f176962e5e0aa80fdcc32d3d24e2cc5bee3a1/oarepo_config-3.1.0-py3-none-any.whl", hash = "sha256:d6302b4f51fab5900478a04534dd0d4ef37ee70a95a94e7e63398fe562a3ef97", size = 70778, upload-time = "2026-11-26T16:39:33.796Z" },
+    { url = "https://files.pythonhosted.org/packages/82/d2/083f47a12c8bb5739c6d5b262e8b8fec00aedbff2838eeacb55d79941d9c/oarepo_config-3.1.1-py3-none-any.whl", hash = "sha256:d73378295c7ab4a60d757e8ac3cdaccb7e37b5c64d748196ba7e98ab06fe5415", size = 70818, upload-time = "2026-12-09T14:26:57.539Z" },
 ]
 
 [[package]]
@@ -4229,7 +4229,7 @@ wheels = [
 
 [[package]]
 name = "oarepo-runtime"
-version = "8.0.2"
+version = "8.0.3"
 source = { registry = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/simple" }
 dependencies = [
     { name = "invenio-app" },
@@ -4241,9 +4241,9 @@ dependencies = [
     { name = "setuptools" },
     { name = "signposting" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c8/d7/209d1fe853cc5d06b40db113f56af2ef8bd77518f05a447418c90b53309c/oarepo_runtime-8.0.2.tar.gz", hash = "sha256:db2bf239abc54009cb975bc16041afb56bc6d7abfd882834759fe1ebeafe6763", size = 66327, upload-time = "2026-12-06T12:54:20.94Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/22/3e/56070dd234e345f162a8e845bda479c84b046503533ca947c23993f76b10/oarepo_runtime-8.0.3.tar.gz", hash = "sha256:435ef77e3a73475d117863f5418f83b5072e9ad1332a1b3596e46e20cb83935a", size = 66302, upload-time = "2026-12-10T09:16:48.469Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/77/b896a52375447c720f8c1ef28a065e5f7e020873ad4862a910849a62a831/oarepo_runtime-8.0.2-py3-none-any.whl", hash = "sha256:999a10f65163ba1bcae50ece5e92c97fb2e92d38e00bc7f67ed7313e522a6c6b", size = 89639, upload-time = "2026-12-06T12:54:19.663Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/96/0f6865e5255728dd1db96e76c487f2bf117cb88272895e20288cc98d7dd8/oarepo_runtime-8.0.3-py3-none-any.whl", hash = "sha256:2209bf67e84e8cbed7ac9c4abc738f1a25f8d7b2add2be8674477791852aca2a", size = 89625, upload-time = "2026-12-10T09:16:47.41Z" },
 ]
 
 [[package]]
