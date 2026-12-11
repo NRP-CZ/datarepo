@@ -148,7 +148,7 @@ importers:
         version: 15.8.1
       qs:
         specifier: ^6.9.1
-        version: 6.17.1
+        version: 6.17.2
       query-string:
         specifier: ^7.0.0
         version: 7.1.3
@@ -181,7 +181,7 @@ importers:
         version: 11.18.6(i18next@20.6.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
       react-invenio-forms:
         specifier: ^4.11.0
-        version: 4.17.6(@babel/runtime@7.29.17)(@semantic-ui-react/css-patch@1.1.3)(@tinymce/tinymce-react@4.3.2(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(formik@2.4.9(@types/react@19.3.3)(react@16.14.0))(lodash@4.18.1)(luxon@1.28.1)(prop-types@15.8.1)(query-string@7.1.3)(react-dom@16.14.0(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(tinymce@6.8.6)(yup@0.32.11)
+        version: 4.17.7(@babel/runtime@7.29.17)(@hugerte/hugerte-react@2.0.2(hugerte@1.0.15)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(@semantic-ui-react/css-patch@1.1.3)(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(formik@2.4.9(@types/react@19.3.3)(react@16.14.0))(hugerte@1.0.15)(lodash@4.18.1)(luxon@1.28.1)(prop-types@15.8.1)(query-string@7.1.3)(react-dom@16.14.0(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(yup@0.32.11)
       react-json-view:
         specifier: ^1.21.3
         version: 1.21.3(@types/react@19.3.3)(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
@@ -196,7 +196,7 @@ importers:
         version: 6.30.6(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
       react-searchkit:
         specifier: ^3.0.0
-        version: 3.3.2(@babel/runtime@7.29.17)(@visx/responsive@3.12.0(react@16.14.0))(@visx/scale@3.12.0)(@visx/shape@3.12.0(react@16.14.0))(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(i18next-browser-languagedetector@6.1.8)(i18next@20.6.1)(lodash@4.18.1)(luxon@1.28.1)(qs@6.17.1)(react-dom@16.14.0(react@16.14.0))(react-i18next@11.18.6(i18next@20.6.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-redux@7.2.9(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(redux-thunk@2.4.2(redux@4.2.1))(redux@4.2.1)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0))
+        version: 3.3.2(@babel/runtime@7.29.17)(@visx/responsive@3.12.0(react@16.14.0))(@visx/scale@3.12.0)(@visx/shape@3.12.0(react@16.14.0))(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(i18next-browser-languagedetector@6.1.8)(i18next@20.6.1)(lodash@4.18.1)(luxon@1.28.1)(qs@6.17.2)(react-dom@16.14.0(react@16.14.0))(react-i18next@11.18.6(i18next@20.6.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-redux@7.2.9(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(redux-thunk@2.4.2(redux@4.2.1))(redux@4.2.1)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0))
       react-textarea-autosize:
         specifier: ^8.5.0
         version: 8.5.9(@types/react@19.3.3)(react@16.14.0)
@@ -1260,6 +1260,21 @@ packages:
     peerDependencies:
       leaflet: ^1.2.0
 
+  '@hugerte/framework-integration-shared@1.2.0':
+    resolution: {integrity: sha512-ogcvVO0dFcb/HQAY7itj8xnmeMcHZmtMaOj9uC34ZYopnvj12TGWnfRQwbt8jZMlmoZk2z1TTLmJgvQBuH013A==}
+    peerDependencies:
+      hugerte: ^1.0.4
+
+  '@hugerte/hugerte-react@2.0.2':
+    resolution: {integrity: sha512-vIVEX2mpxX/Vl9pvzhOd4bKEktS2sSOrd8smS6lIqgqETsuWTfLbjvXWni99i2a+VEMfWvK+nLqP8AmYhcELBQ==}
+    peerDependencies:
+      hugerte: ^1.0.6
+      react: ^19.0.0 || ^18.0.0 || ^17.0.1 || ^16.7.0
+      react-dom: ^19.0.0 || ^18.0.0 || ^17.0.1 || ^16.7.0
+    peerDependenciesMeta:
+      hugerte:
+        optional: true
+
   '@humanwhocodes/config-array@0.13.0':
     resolution: {integrity: sha512-DZLEEqFWQFiyK6h5YIeynKx7JlvCYWL0cImfSRXZ9l4Sg2efkFGTuFf6vzXjK1cq6IYkU+Eg/JizXw+TD2vRNw==}
     engines: {node: '>=10.10.0'}
@@ -1943,8 +1958,8 @@ packages:
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
-  '@types/express-serve-static-core@5.1.3':
-    resolution: {integrity: sha512-dPfW8NFiOF4wOHc7+N/QSxlY9cfSsenewGbAz8C8U/MULPd/YZ27LvJUIlzaXie7e6Ove9YunJGgC9tbHD2cKw==}
+  '@types/express-serve-static-core@5.1.4':
+    resolution: {integrity: sha512-T/lMumr9/Yx2lI/3BC+YlMB3MZe8wo61wqsANks61vsrvscX+knG8CFp1XLWEHOqGVyPEBCsMqu81u/sO2iJZA==}
 
   '@types/express@5.0.6':
     resolution: {integrity: sha512-sKYVuV7Sv9fbPIt/442koC7+IIwK5olP1KWeD88e/idgoJqDm3JV/YUiPwkoKK92ylff2MGxSz1CSjsXelx0YA==}
@@ -1981,11 +1996,11 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@22.20.7':
-    resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
+  '@types/node@22.20.8':
+    resolution: {integrity: sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/pako@1.0.7':
     resolution: {integrity: sha512-YBtzT2ztNF6R/9+UXj2wTGFnC9NklAnASt3sC0h2m1bbH7G6FyBIkt4AN8ThZpNfxUo1b2iMVO0UawiJymEt8A==}
@@ -2396,11 +2411,11 @@ packages:
   '@webassemblyjs/wast-printer@1.14.1':
     resolution: {integrity: sha512-kPSSXE6De1XOR820C90RIo2ogvZG+c3KiHzqUoO/F34Y2shGzesfqv7o57xrxovZJH/MetF5UjroJ/R/3isoiw==}
 
-  '@webrecorder/wabac@2.28.1':
-    resolution: {integrity: sha512-BIIyzGGI+EVEo0zsLzvt0huzYrNlBmv2qszUoi6M9imE9EhZiqnEwevQK+IT4Km4pA/BuVMut5HJUUKTf7IBIg==}
+  '@webrecorder/wabac@2.28.2':
+    resolution: {integrity: sha512-87S0VBs1j7H91+PgKcWbdppYUiPUm6iK6b8an1j5RNWigPjljtGwL6ODg+dFHykTHHZI5WPZwcTBWcGyVSWWhg==}
 
-  '@webrecorder/wombat@3.11.4':
-    resolution: {integrity: sha512-IHmglZfNgRSy+jqCtpz1idyZHAAQMPW6RSxiLI2KVYqHXYWGOfXMKI41yxBfkyOPDiv3URy8SQTGVfVfj9J0zA==}
+  '@webrecorder/wombat@3.11.5':
+    resolution: {integrity: sha512-xJ9/YHJrUDW19shonbDpvRuAz/TQogVFVmm38YtcgZ4aTgp+xMzPtIA/TSN8k/ojHtO1wypUw+ld6+cOchxxug==}
 
   '@xmldom/xmldom@0.8.15':
     resolution: {integrity: sha512-/5NV/vDALVFDXgLmfsy9TRCBlKwO2LNBFzpzvb9iIj+jR+eSc6DLYYvVOdivT/jm7MtU6TebYuRmzEOI7w40UA==}
@@ -3328,8 +3343,8 @@ packages:
   electron-log@4.4.8:
     resolution: {integrity: sha512-QQ4GvrXO+HkgqqEOYbi+DHL7hj5JM+nHi/j+qrN9zeeXVKy8ZABgbu4CnG+BBqDZ2+tbeq9tUC4DZfIWFU5AZA==}
 
-  electron-to-chromium@1.5.504:
-    resolution: {integrity: sha512-O0cyU+BBK9YG23S9lMVw0fshIhB/RKuQCs8pgeefj7YltmFlSrqLMDyiQHBP8xWlg+mhdE3lZsmwTrQm9CtTWA==}
+  electron-to-chromium@1.5.505:
+    resolution: {integrity: sha512-kxiBs+FZMQyYMRjM1JMxwC374KRfarCiFnNSlCkFPEUqFOn2oDc8l3Nq2fEEkCuZ/L67GLJiPlVJkcGQcmnCEQ==}
 
   electron-updater@6.8.11:
     resolution: {integrity: sha512-12U/mbzaIKQS3Q543aQ7DjyAZMXeVJy1Wpu0qdq5ne4RXpIQDpWYm25zRjgXngAoo6swMrm4C4owGyiIipelsg==}
@@ -3996,6 +4011,9 @@ packages:
   https-proxy-agent@5.0.1:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
     engines: {node: '>= 6'}
+
+  hugerte@1.0.15:
+    resolution: {integrity: sha512-ylo8CIxCOeuVD5yngUXcazEld8ADRrCBoRHqxlh74/dDSUUI036ML7dF5D6RC8pQR3vJeBf2cNsHbJkt7gtXtg==}
 
   i18next-browser-languagedetector@6.1.8:
     resolution: {integrity: sha512-Svm+MduCElO0Meqpj1kJAriTC6OhI41VhlT/A0UPjGoPZBhAHIaGE5EfsHlTpgdH09UVX7rcc72pSDDBeKSQQA==}
@@ -4941,8 +4959,8 @@ packages:
       encoding:
         optional: true
 
-  node-releases@2.0.67:
-    resolution: {integrity: sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg==}
+  node-releases@2.0.68:
+    resolution: {integrity: sha512-lZJDB8ekFEoJtlzAyNZnUXcMYT+bXeLvC4IwVJf4J1rCUfDlMPphEVPzj9b7ysEJqIglwP5qS92CXFqDCg5VxA==}
     engines: {node: '>=18'}
 
   normalize-path@3.0.0:
@@ -5498,8 +5516,8 @@ packages:
   qr-creator@1.0.0:
     resolution: {integrity: sha512-C0cqfbS1P5hfqN4NhsYsUXePlk9BO+a45bAQ3xLYjBL3bOIFzoVEjs79Fado9u9BPBD3buHi3+vY+C8tHh4qMQ==}
 
-  qs@6.17.1:
-    resolution: {integrity: sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==}
+  qs@6.17.2:
+    resolution: {integrity: sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==}
     engines: {node: '>=0.6'}
 
   query-string@7.1.3:
@@ -5601,15 +5619,16 @@ packages:
       react-native:
         optional: true
 
-  react-invenio-forms@4.17.6:
-    resolution: {integrity: sha512-9jXUuYmFsv59mB4bmgchLbOpqRjwG3oaktZQqe6pCe/2I7eG7ss5ukD7Sv0qeqjEd62q1qjtbk1MhDKBQS8B8A==}
+  react-invenio-forms@4.17.7:
+    resolution: {integrity: sha512-G3HVodMPh23canWvm8okfq0INhV5xiCgdS1OdOBvvmKAMSglEMaGrq7pkjVYXkR6oOqJD09SgChGkuFhDN6PLQ==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       '@babel/runtime': ^7.26.10
+      '@hugerte/hugerte-react': ^2.0.2
       '@semantic-ui-react/css-patch': ^1.0.0
-      '@tinymce/tinymce-react': ^4.3.0
       axios: ^1.8.2
       formik: ^2.1.0
+      hugerte: ^1.0.15
       lodash: ^4.17.0
       luxon: ^1.23.0
       prop-types: ^15.8.1
@@ -5619,7 +5638,6 @@ packages:
       react-overridable: ^1.0.0
       semantic-ui-css: ^2.4.0
       semantic-ui-react: ^2.1.0
-      tinymce: ^6.7.2
       yup: ^0.32.11
 
   react-is@16.13.1:
@@ -5945,8 +5963,8 @@ packages:
     resolution: {integrity: sha512-pN/yOAvcC+5rQ5nERGuwrjLlYvLTbCibnZ1I7B1LaiAz9BRBlE9GMgE/eqV30P7aJQUf7Ddimy/RsbYO/GrVGg==}
     engines: {node: '>= 10.13.0'}
 
-  schema-utils@4.8.6:
-    resolution: {integrity: sha512-p1AakpIb7UaoNejuUDx3I4Szh1rRrTurfbHpdyeUvOLWeZ+2D93xepCWWb1bhA9l/Ca0msnHIxtRAVXknESeHA==}
+  schema-utils@4.8.7:
+    resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -6672,8 +6690,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@7.5.14:
-    resolution: {integrity: sha512-u9Oi2nQ8SZnTUAf6spLLKF5TyqoG3Nbbrd4ai6Sjo4P24bycDewhQqtNMIg4bFpnpH/TD4qk4IuAVhT0HIIqug==}
+  ws@7.5.15:
+    resolution: {integrity: sha512-BJnqpJuX9+Jc4vWQXoqKT7rjr5k5kc6PfFjtc8MeMgZGRaEBVcMwOpXqh5JIfSnm27PDlllxHggyUvB8CSMM1g==}
     engines: {node: '>=8.3.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -7863,6 +7881,18 @@ snapshots:
       lodash: 4.18.1
       polyclip-ts: 0.16.8
 
+  '@hugerte/framework-integration-shared@1.2.0(hugerte@1.0.15)':
+    dependencies:
+      hugerte: 1.0.15
+
+  '@hugerte/hugerte-react@2.0.2(hugerte@1.0.15)(react-dom@16.14.0(react@16.14.0))(react@16.14.0)':
+    dependencies:
+      '@hugerte/framework-integration-shared': 1.2.0(hugerte@1.0.15)
+      react: 16.14.0
+      react-dom: 16.14.0(react@16.14.0)
+    optionalDependencies:
+      hugerte: 1.0.15
+
   '@humanwhocodes/config-array@0.13.0(supports-color@8.1.1)':
     dependencies:
       '@humanwhocodes/object-schema': 2.0.3
@@ -8519,16 +8549,16 @@ snapshots:
   '@types/body-parser@2.2.0':
     dependencies:
       '@types/connect': 3.4.38
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
 
   '@types/compression@1.8.1':
     dependencies:
       '@types/express': 5.0.6
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
 
   '@types/d3-array@3.0.3': {}
 
@@ -8575,9 +8605,9 @@ snapshots:
 
   '@types/estree@1.0.11': {}
 
-  '@types/express-serve-static-core@5.1.3':
+  '@types/express-serve-static-core@5.1.4':
     dependencies:
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
       '@types/qs': 6.15.1
       '@types/range-parser': 1.2.7
       '@types/send': 1.2.1
@@ -8585,7 +8615,7 @@ snapshots:
   '@types/express@5.0.6':
     dependencies:
       '@types/body-parser': 2.2.0
-      '@types/express-serve-static-core': 5.1.3
+      '@types/express-serve-static-core': 5.1.4
       '@types/serve-static': 2.2.0
 
   '@types/geojson@7946.0.16': {}
@@ -8615,11 +8645,11 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@22.20.7':
+  '@types/node@22.20.8':
     dependencies:
       undici-types: 6.21.0
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -8648,16 +8678,16 @@ snapshots:
 
   '@types/send@1.2.1':
     dependencies:
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
 
   '@types/serve-static@2.2.0':
     dependencies:
       '@types/http-errors': 2.0.5
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
 
   '@types/stream-buffers@3.0.8':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/swagger-ui-dist@3.30.6': {}
 
@@ -9139,13 +9169,13 @@ snapshots:
       '@webassemblyjs/ast': 1.14.1
       '@xtuc/long': 4.2.2
 
-  '@webrecorder/wabac@2.28.1':
+  '@webrecorder/wabac@2.28.2':
     dependencies:
       '@peculiar/asn1-ecc': 2.11.1
       '@peculiar/asn1-schema': 2.11.1
       '@peculiar/x509': 1.14.3
       '@types/js-levenshtein': 1.1.3
-      '@webrecorder/wombat': 3.11.4
+      '@webrecorder/wombat': 3.11.5
       acorn: 8.19.0
       auto-js-ipfs: 2.3.0
       base64-js: 1.5.1
@@ -9166,7 +9196,7 @@ snapshots:
       stream-browserify: 3.0.0
       warcio: 2.4.12
 
-  '@webrecorder/wombat@3.11.4':
+  '@webrecorder/wombat@3.11.5':
     dependencies:
       warcio: 2.4.12
 
@@ -9421,7 +9451,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.17(supports-color@8.1.1)
       find-cache-dir: 4.0.0
-      schema-utils: 4.8.6(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34))
+      schema-utils: 4.8.7(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34))
       webpack: 5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34)
 
   babel-plugin-macros@3.1.0:
@@ -9524,7 +9554,7 @@ snapshots:
       http-errors: 2.0.1
       iconv-lite: 0.7.3
       on-finished: 2.4.2
-      qs: 6.17.1
+      qs: 6.17.2
       raw-body: 3.0.2
       type-is: 2.1.0
     transitivePeerDependencies:
@@ -9674,8 +9704,8 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.43
       caniuse-lite: 1.0.30001832
-      electron-to-chromium: 1.5.504
-      node-releases: 2.0.67
+      electron-to-chromium: 1.5.505
+      node-releases: 2.0.68
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
   buffer-from@1.1.2: {}
@@ -10272,7 +10302,7 @@ snapshots:
 
   electron-log@4.4.8: {}
 
-  electron-to-chromium@1.5.504: {}
+  electron-to-chromium@1.5.505: {}
 
   electron-updater@6.8.11(supports-color@8.1.1):
     dependencies:
@@ -10753,7 +10783,7 @@ snapshots:
       once: 1.4.0
       parseurl: 1.3.3
       proxy-addr: 2.0.8
-      qs: 6.17.1
+      qs: 6.17.2
       range-parser: 1.3.0
       router: 2.3.0(supports-color@8.1.1)
       send: 1.2.1(supports-color@8.1.1)
@@ -11177,6 +11207,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  hugerte@1.0.15: {}
+
   i18next-browser-languagedetector@6.1.8:
     dependencies:
       '@babel/runtime': 7.29.17
@@ -11447,7 +11479,7 @@ snapshots:
 
   jest-worker@27.5.1:
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
@@ -12097,7 +12129,7 @@ snapshots:
   minimizer-webpack-plugin@5.16.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34)(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34)):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.6(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34))
+      schema-utils: 4.8.7(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34))
       terser: 5.51.4
       webpack: 5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34)
     optionalDependencies:
@@ -12130,7 +12162,7 @@ snapshots:
       '@types/benchmark': 2.1.5
       '@types/compression': 1.8.1
       '@types/express': 5.0.6
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
       '@types/swagger-ui-dist': 3.30.6
       argparse: 2.0.1
       compression: 1.8.2(supports-color@8.1.1)
@@ -12248,7 +12280,7 @@ snapshots:
     dependencies:
       whatwg-url: 5.0.0
 
-  node-releases@2.0.67: {}
+  node-releases@2.0.68: {}
 
   normalize-path@3.0.0: {}
 
@@ -12870,7 +12902,7 @@ snapshots:
 
   qr-creator@1.0.0: {}
 
-  qs@6.17.1:
+  qs@6.17.2:
     dependencies:
       es-define-property: 1.0.1
       side-channel: 1.1.1
@@ -12999,13 +13031,14 @@ snapshots:
     optionalDependencies:
       react-dom: 16.14.0(react@16.14.0)
 
-  react-invenio-forms@4.17.6(@babel/runtime@7.29.17)(@semantic-ui-react/css-patch@1.1.3)(@tinymce/tinymce-react@4.3.2(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(formik@2.4.9(@types/react@19.3.3)(react@16.14.0))(lodash@4.18.1)(luxon@1.28.1)(prop-types@15.8.1)(query-string@7.1.3)(react-dom@16.14.0(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(tinymce@6.8.6)(yup@0.32.11):
+  react-invenio-forms@4.17.7(@babel/runtime@7.29.17)(@hugerte/hugerte-react@2.0.2(hugerte@1.0.15)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(@semantic-ui-react/css-patch@1.1.3)(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(formik@2.4.9(@types/react@19.3.3)(react@16.14.0))(hugerte@1.0.15)(lodash@4.18.1)(luxon@1.28.1)(prop-types@15.8.1)(query-string@7.1.3)(react-dom@16.14.0(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(yup@0.32.11):
     dependencies:
       '@babel/runtime': 7.29.17
+      '@hugerte/hugerte-react': 2.0.2(hugerte@1.0.15)(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
       '@semantic-ui-react/css-patch': 1.1.3
-      '@tinymce/tinymce-react': 4.3.2(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
       axios: 1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       formik: 2.4.9(@types/react@19.3.3)(react@16.14.0)
+      hugerte: 1.0.15
       lodash: 4.18.1
       luxon: 1.28.1
       prop-types: 15.8.1
@@ -13015,7 +13048,6 @@ snapshots:
       react-overridable: 1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
       semantic-ui-css: 2.5.0
       semantic-ui-react: 2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
-      tinymce: 6.8.6
       yup: 0.32.11
 
   react-is@16.13.1: {}
@@ -13100,7 +13132,7 @@ snapshots:
       '@remix-run/router': 1.23.4
       react: 16.14.0
 
-  react-searchkit@3.3.2(@babel/runtime@7.29.17)(@visx/responsive@3.12.0(react@16.14.0))(@visx/scale@3.12.0)(@visx/shape@3.12.0(react@16.14.0))(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(i18next-browser-languagedetector@6.1.8)(i18next@20.6.1)(lodash@4.18.1)(luxon@1.28.1)(qs@6.17.1)(react-dom@16.14.0(react@16.14.0))(react-i18next@11.18.6(i18next@20.6.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-redux@7.2.9(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(redux-thunk@2.4.2(redux@4.2.1))(redux@4.2.1)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0)):
+  react-searchkit@3.3.2(@babel/runtime@7.29.17)(@visx/responsive@3.12.0(react@16.14.0))(@visx/scale@3.12.0)(@visx/shape@3.12.0(react@16.14.0))(axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(i18next-browser-languagedetector@6.1.8)(i18next@20.6.1)(lodash@4.18.1)(luxon@1.28.1)(qs@6.17.2)(react-dom@16.14.0(react@16.14.0))(react-i18next@11.18.6(i18next@20.6.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-overridable@1.1.0(@babel/runtime@7.29.17)(prop-types@15.8.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react-redux@7.2.9(react-dom@16.14.0(react@16.14.0))(react@16.14.0))(react@16.14.0)(redux-thunk@2.4.2(redux@4.2.1))(redux@4.2.1)(semantic-ui-css@2.5.0)(semantic-ui-react@2.1.5(react-dom@16.14.0(react@16.14.0))(react@16.14.0)):
     dependencies:
       '@babel/runtime': 7.29.17
       '@visx/responsive': 3.12.0(react@16.14.0)
@@ -13111,7 +13143,7 @@ snapshots:
       i18next-browser-languagedetector: 6.1.8
       lodash: 4.18.1
       luxon: 1.28.1
-      qs: 6.17.1
+      qs: 6.17.2
       react: 16.14.0
       react-dom: 16.14.0(react@16.14.0)
       react-i18next: 11.18.6(i18next@20.6.1)(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
@@ -13266,7 +13298,7 @@ snapshots:
     dependencies:
       '@fortawesome/fontawesome-free': 5.15.4
       '@shoelace-style/shoelace': 2.15.1(@types/react@19.3.3)
-      '@webrecorder/wabac': 2.28.1
+      '@webrecorder/wabac': 2.28.2
       bulma: 0.9.4
       electron-log: 4.4.8
       electron-updater: 6.8.11(supports-color@8.1.1)
@@ -13422,7 +13454,7 @@ snapshots:
       ajv: 6.15.0
       ajv-keywords: 3.5.2(ajv@6.15.0)
 
-  schema-utils@4.8.6(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34)):
+  schema-utils@4.8.7(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
@@ -14078,7 +14110,7 @@ snapshots:
   url@0.11.4:
     dependencies:
       punycode: 1.4.1
-      qs: 6.17.1
+      qs: 6.17.2
 
   use-composed-ref@1.4.0(@types/react@19.3.3)(react@16.14.0):
     dependencies:
@@ -14201,7 +14233,7 @@ snapshots:
       opener: 1.5.2
       picocolors: 1.1.1
       sirv: 2.0.4
-      ws: 7.5.14
+      ws: 7.5.15
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -14232,7 +14264,7 @@ snapshots:
       graceful-fs: 4.2.12
       mime-db: 1.54.0
       minimizer-webpack-plugin: 5.16.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34)(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34))
-      schema-utils: 4.8.6(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34))
+      schema-utils: 4.8.7(webpack@5.113.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(postcss@8.5.34))
       tapable: 2.3.6
       watchpack: 2.6.4
       webpack-sources: 3.7.1
@@ -14320,7 +14352,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@7.5.14: {}
+  ws@7.5.15: {}
 
   xml-naming@0.3.1: {}
 
