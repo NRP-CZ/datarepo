@@ -211,7 +211,7 @@ importers:
         version: 2.4.2(redux@4.2.1)
       replaywebpage:
         specifier: ^2.3.16
-        version: 2.5.6(@types/react@19.3.3)(supports-color@8.1.1)
+        version: 2.5.7(@types/react@19.3.3)(supports-color@8.1.1)
       sanitize-html:
         specifier: 2.13.0
         version: 2.13.0
@@ -4959,8 +4959,8 @@ packages:
       encoding:
         optional: true
 
-  node-releases@2.0.68:
-    resolution: {integrity: sha512-lZJDB8ekFEoJtlzAyNZnUXcMYT+bXeLvC4IwVJf4J1rCUfDlMPphEVPzj9b7ysEJqIglwP5qS92CXFqDCg5VxA==}
+  node-releases@2.0.69:
+    resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
     engines: {node: '>=18'}
 
   normalize-path@3.0.0:
@@ -5826,8 +5826,8 @@ packages:
   remark-stringify@11.0.0:
     resolution: {integrity: sha512-1OSmLd3awB/t8qdoEOMazZkNsfVTeY4fTsgzcQFdXNq8ToTN4ZGwrMnlda4K6smTFKD+GRV6O48i6Z4iKgPPpw==}
 
-  replaywebpage@2.5.6:
-    resolution: {integrity: sha512-wcvDjjnCG/WHrUoymYS0gwyE1uHQ442B5QQtSKli+JfXA4wzmSMm+tFPTbr1oxL6T8VZa2Et/K9ddeAqNSPzgA==}
+  replaywebpage@2.5.7:
+    resolution: {integrity: sha512-c4F+JjLqPXBG0YyYkmulgOtkwL23nVcOCLpaIxNh+pYTP9uR3Q22IXqkQ0dx3Pvz4X1T6oVlH5gHqMGL56VRzA==}
     engines: {node: '>=22 <25'}
 
   require-directory@2.1.1:
@@ -9705,7 +9705,7 @@ snapshots:
       baseline-browser-mapping: 2.11.43
       caniuse-lite: 1.0.30001832
       electron-to-chromium: 1.5.505
-      node-releases: 2.0.68
+      node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
   buffer-from@1.1.2: {}
@@ -12280,7 +12280,7 @@ snapshots:
     dependencies:
       whatwg-url: 5.0.0
 
-  node-releases@2.0.68: {}
+  node-releases@2.0.69: {}
 
   normalize-path@3.0.0: {}
 
@@ -13294,7 +13294,7 @@ snapshots:
       mdast-util-to-markdown: 2.2.6
       unified: 11.0.5
 
-  replaywebpage@2.5.6(@types/react@19.3.3)(supports-color@8.1.1):
+  replaywebpage@2.5.7(@types/react@19.3.3)(supports-color@8.1.1):
     dependencies:
       '@fortawesome/fontawesome-free': 5.15.4
       '@shoelace-style/shoelace': 2.15.1(@types/react@19.3.3)
