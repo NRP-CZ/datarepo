@@ -14,9 +14,13 @@ theme = WebpackThemeBundle(
         "semantic-ui": dict(  # noqa C408 invenio convention
             entry={
                 "datasets_search": "./js/datasets/search/index.js",
-                "datasets_deposit_form": "./js/datasets/forms/index.js",
+                "datasets_deposit_form": "./js/datasets/forms/rjsf-demo.js",
             },
-            dependencies={},
+            dependencies={
+                "@rjsf/core": "^6.0.0",
+                "@rjsf/semantic-ui": "^6.0.0",
+                "@rjsf/validator-ajv8": "^6.0.0",
+            },
             # TODO: pinned less dependency, because in version 4.6 of less, they are using exclusively ES modules
             # and less loader is using require
             devDependencies={"less": "4.5.1"},

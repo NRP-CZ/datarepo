@@ -1,0 +1,65 @@
+{
+  "sections": [
+    {
+      "key": "community-and-access",
+      "label": "Community and Access",
+      "fields": [
+        "access"
+      ]
+    },
+    {
+      "key": "files",
+      "label": "Upload files",
+      "fields": [
+        "files.enabled"
+      ]
+    },
+    {
+      "key": "general-information",
+      "label": "General information",
+      "fields": [
+        "metadata.title",
+        "metadata.description",
+        "metadata.additional_descriptions",
+        "metadata.resource_type",
+        "metadata.creators",
+        "metadata.contributors",
+        "metadata.publication_date",
+        "metadata.publisher",
+        "metadata.version",
+        "metadata.languages",
+        "metadata.subjects",
+        "metadata.rights",
+        "metadata.dates"
+      ]
+    },
+    {
+      "key": "funding",
+      "label": "Funding",
+      "fields": [
+        "metadata.funding"
+      ]
+    },
+    {
+      "key": "alternative-identifiers",
+      "label": "Alternative identifiers",
+      "fields": [
+        "metadata.identifiers"
+      ]
+    },
+    {
+      "key": "related-works",
+      "label": "Related works",
+      "fields": [
+        "metadata.related_resources"
+      ]
+    },
+    {
+      "key": "locations",
+      "label": "Geographic locations",
+      "fields": [
+        "metadata.locations"
+      ]
+    }
+  ]
+}

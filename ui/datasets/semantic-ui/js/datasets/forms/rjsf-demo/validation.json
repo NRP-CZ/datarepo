@@ -1,0 +1,292 @@
+{
+  "$comment": "Validation rules layered over schema.json (model schema, kept unchanged). Deep-merged at runtime by validation.js: objects merge, 'required' arrays are united. 'x-errorMessage' sets the message for a keyword on that node.",
+  "properties": {
+    "metadata": {
+      "required": [
+        "title",
+        "resource_type",
+        "creators",
+        "publication_date"
+      ],
+      "properties": {
+        "title": {
+          "minLength": 1
+        },
+        "resource_type": {
+          "required": [
+            "id"
+          ]
+        },
+        "creators": {
+          "minItems": 1,
+          "items": {
+            "required": [
+              "person_or_org"
+            ],
+            "properties": {
+              "person_or_org": {
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "personal",
+                      "organizational"
+                    ]
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "organizational"
+                    }
+                  },
+                  "required": [
+                    "type"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "name"
+                  ]
+                },
+                "else": {
+                  "required": [
+                    "family_name"
+                  ]
+                }
+              },
+              "affiliations": {
+                "items": {
+                  "required": [
+                    "name"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "contributors": {
+          "items": {
+            "required": [
+              "person_or_org",
+              "role"
+            ],
+            "properties": {
+              "person_or_org": {
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "personal",
+                      "organizational"
+                    ]
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "organizational"
+                    }
+                  },
+                  "required": [
+                    "type"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "name"
+                  ]
+                },
+                "else": {
+                  "required": [
+                    "family_name"
+                  ]
+                }
+              },
+              "affiliations": {
+                "items": {
+                  "required": [
+                    "name"
+                  ]
+                }
+              },
+              "role": {
+                "required": [
+                  "id"
+                ]
+              }
+            }
+          }
+        },
+        "additional_descriptions": {
+          "items": {
+            "required": [
+              "description",
+              "type"
+            ],
+            "properties": {
+              "type": {
+                "required": [
+                  "id"
+                ]
+              }
+            }
+          }
+        },
+        "subjects": {
+          "items": {
+            "required": [
+              "subject"
+            ]
+          }
+        },
+        "dates": {
+          "items": {
+            "required": [
+              "date",
+              "type"
+            ],
+            "properties": {
+              "type": {
+                "required": [
+                  "id"
+                ]
+              }
+            }
+          }
+        },
+        "funding": {
+          "items": {
+            "required": [
+              "funder"
+            ],
+            "properties": {
+              "funder": {
+                "required": [
+                  "name"
+                ]
+              }
+            }
+          }
+        },
+        "identifiers": {
+          "items": {
+            "required": [
+              "identifier",
+              "scheme"
+            ],
+            "properties": {
+              "identifier": {
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "related_resources": {
+          "items": {
+            "required": [
+              "relation_type"
+            ],
+            "properties": {
+              "relation_type": {
+                "required": [
+                  "id"
+                ]
+              },
+              "resource_type": {
+                "required": [
+                  "id"
+                ]
+              },
+              "identifiers": {
+                "items": {
+                  "required": [
+                    "identifier",
+                    "scheme"
+                  ],
+                  "properties": {
+                    "identifier": {
+                      "minLength": 1
+                    }
+                  }
+                }
+              },
+              "resource_url": {
+                "format": "uri"
+              }
+            },
+            "anyOf": [
+              {
+                "required": [
+                  "title"
+                ]
+              },
+              {
+                "required": [
+                  "identifiers"
+                ],
+                "properties": {
+                  "identifiers": {
+                    "minItems": 1
+                  }
+                }
+              }
+            ],
+            "x-errorMessage": {
+              "anyOf": "Fill in a title or at least one identifier"
+            }
+          }
+        },
+        "locations": {
+          "properties": {
+            "features": {
+              "items": {
+                "required": [
+                  "place"
+                ],
+                "properties": {
+                  "place": {
+                    "minLength": 1
+                  },
+                  "geometry": {
+                    "required": [
+                      "type",
+                      "coordinates"
+                    ],
+                    "properties": {
+                      "type": {
+                        "enum": [
+                          "Point",
+                          "MultiPoint",
+                          "Polygon"
+                        ],
+                        "x-errorMessage": {
+                          "enum": "Geometry: only Point, MultiPoint and Polygon are supported"
+                        }
+                      },
+                      "coordinates": {
+                        "type": "array"
+                      }
+                    }
+                  },
+                  "identifiers": {
+                    "items": {
+                      "required": [
+                        "identifier",
+                        "scheme"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

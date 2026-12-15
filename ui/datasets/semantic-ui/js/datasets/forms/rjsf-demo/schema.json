@@ -1,0 +1,2917 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "id": "local://records/record-v1.0.0.json",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "files": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      }
+    },
+    "ccmm_xml": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object",
+      "unevaluatedProperties": false,
+      "properties": {
+        "iri": {
+          "type": "string"
+        },
+        "publication_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "version": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "additional_titles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "type": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "lang": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "additional_descriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "description": {
+                "type": "string"
+              },
+              "type": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "lang": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "metadata_identifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "iri": {
+                "type": "string"
+              },
+              "conforms_to_standards": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "iri": {
+                      "type": "string"
+                    },
+                    "label": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "lang": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "@v": {
+                                "type": "string"
+                              },
+                              "title": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "value": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "date_created": {
+                "type": "string",
+                "format": "date"
+              },
+              "date_updated": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "format": "date"
+                }
+              },
+              "languages": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "@v": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "original_repository": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "iri": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "lang": {
+                          "type": "object",
+                          "unevaluatedProperties": false,
+                          "properties": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "@v": {
+                              "type": "string"
+                            },
+                            "title": {
+                              "type": "object",
+                              "additionalProperties": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "value": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "qualified_relations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "role": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "affiliations": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "identifiers": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "unevaluatedProperties": false,
+                              "properties": {
+                                "identifier": {
+                                  "type": "string"
+                                },
+                                "scheme": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "@v": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "person_or_org": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        },
+                        "given_name": {
+                          "type": "string"
+                        },
+                        "family_name": {
+                          "type": "string"
+                        },
+                        "identifiers": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "identifier": {
+                                "type": "string"
+                              },
+                              "scheme": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "identifiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "identifier": {
+                "type": "string"
+              },
+              "scheme": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "locations": {
+          "type": "object",
+          "unevaluatedProperties": false,
+          "properties": {
+            "features": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "geometry": {
+                    "type": "object",
+                    "additionalProperties": true
+                  },
+                  "identifiers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "identifier": {
+                          "type": "string"
+                        },
+                        "scheme": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "place": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "creators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "role": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "affiliations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "identifiers": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "identifier": {
+                            "type": "string"
+                          },
+                          "scheme": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "@v": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "person_or_org": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "given_name": {
+                    "type": "string"
+                  },
+                  "family_name": {
+                    "type": "string"
+                  },
+                  "identifiers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "identifier": {
+                          "type": "string"
+                        },
+                        "scheme": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "contributors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "role": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "affiliations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "identifiers": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "identifier": {
+                            "type": "string"
+                          },
+                          "scheme": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "@v": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "person_or_org": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "given_name": {
+                    "type": "string"
+                  },
+                  "family_name": {
+                    "type": "string"
+                  },
+                  "identifiers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "identifier": {
+                          "type": "string"
+                        },
+                        "scheme": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "dates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "type": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "description": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "subjects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "subject": {
+                "type": "string"
+              },
+              "identifiers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "identifier": {
+                      "type": "string"
+                    },
+                    "scheme": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "id": {
+                "type": "string"
+              },
+              "@v": {
+                "type": "string"
+              },
+              "scheme": {
+                "type": "string"
+              },
+              "props": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "distributions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "distribution_data_service": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "iri": {
+                    "type": "string"
+                  },
+                  "access_services": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "iri": {
+                          "type": "string"
+                        },
+                        "endpoint_urls": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "iri": {
+                                "type": "string"
+                              },
+                              "alternate_titles": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "unevaluatedProperties": false,
+                                  "properties": {
+                                    "iri": {
+                                      "type": "string"
+                                    },
+                                    "alternate_title_type": {
+                                      "type": "object",
+                                      "unevaluatedProperties": false,
+                                      "properties": {
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "@v": {
+                                          "type": "string"
+                                        },
+                                        "title": {
+                                          "type": "object",
+                                          "additionalProperties": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "title": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "unevaluatedProperties": false,
+                                        "properties": {
+                                          "lang": {
+                                            "type": "object",
+                                            "unevaluatedProperties": false,
+                                            "properties": {
+                                              "id": {
+                                                "type": "string"
+                                              },
+                                              "@v": {
+                                                "type": "string"
+                                              },
+                                              "title": {
+                                                "type": "object",
+                                                "additionalProperties": {
+                                                  "type": "string"
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "value": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "identifiers": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "unevaluatedProperties": false,
+                                  "properties": {
+                                    "iri": {
+                                      "type": "string"
+                                    },
+                                    "value": {
+                                      "type": "string"
+                                    },
+                                    "scheme": {
+                                      "type": "object",
+                                      "unevaluatedProperties": false,
+                                      "properties": {
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "@v": {
+                                          "type": "string"
+                                        },
+                                        "title": {
+                                          "type": "object",
+                                          "additionalProperties": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "authorized": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                }
+                              },
+                              "qualified_relations": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "unevaluatedProperties": false,
+                                  "properties": {
+                                    "iri": {
+                                      "type": "string"
+                                    },
+                                    "relation": {
+                                      "type": "object",
+                                      "unevaluatedProperties": false,
+                                      "properties": {
+                                        "organization": {
+                                          "type": "object",
+                                          "unevaluatedProperties": false,
+                                          "properties": {
+                                            "iri": {
+                                              "type": "string"
+                                            },
+                                            "alternate_names": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "object",
+                                                "unevaluatedProperties": false,
+                                                "properties": {
+                                                  "lang": {
+                                                    "type": "object",
+                                                    "unevaluatedProperties": false,
+                                                    "properties": {
+                                                      "id": {
+                                                        "type": "string"
+                                                      },
+                                                      "@v": {
+                                                        "type": "string"
+                                                      },
+                                                      "title": {
+                                                        "type": "object",
+                                                        "additionalProperties": {
+                                                          "type": "string"
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "value": {
+                                                    "type": "string"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "contact_points": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "object",
+                                                "unevaluatedProperties": false,
+                                                "properties": {
+                                                  "iri": {
+                                                    "type": "string"
+                                                  },
+                                                  "addresses": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "object",
+                                                      "unevaluatedProperties": false,
+                                                      "properties": {
+                                                        "iri": {
+                                                          "type": "string"
+                                                        },
+                                                        "address_areas": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "administrative_unit_level_1s": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "administrative_unit_level_2s": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "full_addresses": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "label": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "object",
+                                                            "unevaluatedProperties": false,
+                                                            "properties": {
+                                                              "lang": {
+                                                                "type": "object",
+                                                                "unevaluatedProperties": false,
+                                                                "properties": {
+                                                                  "id": {
+                                                                    "type": "string"
+                                                                  },
+                                                                  "@v": {
+                                                                    "type": "string"
+                                                                  },
+                                                                  "title": {
+                                                                    "type": "object",
+                                                                    "additionalProperties": {
+                                                                      "type": "string"
+                                                                    }
+                                                                  }
+                                                                }
+                                                              },
+                                                              "value": {
+                                                                "type": "string"
+                                                              }
+                                                            }
+                                                          }
+                                                        },
+                                                        "locator_designators": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "locator_names": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "po_boxes": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "post_codes": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "post_names": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "thoroughfares": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "data_boxes": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "string"
+                                                    }
+                                                  },
+                                                  "emails": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "string"
+                                                    }
+                                                  },
+                                                  "phones": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "string"
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "identifiers": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "object",
+                                                "unevaluatedProperties": false,
+                                                "properties": {
+                                                  "iri": {
+                                                    "type": "string"
+                                                  },
+                                                  "value": {
+                                                    "type": "string"
+                                                  },
+                                                  "scheme": {
+                                                    "type": "object",
+                                                    "unevaluatedProperties": false,
+                                                    "properties": {
+                                                      "id": {
+                                                        "type": "string"
+                                                      },
+                                                      "@v": {
+                                                        "type": "string"
+                                                      },
+                                                      "title": {
+                                                        "type": "object",
+                                                        "additionalProperties": {
+                                                          "type": "string"
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "authorized": {
+                                                    "type": "boolean"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "name": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        },
+                                        "person": {
+                                          "type": "object",
+                                          "unevaluatedProperties": false,
+                                          "properties": {
+                                            "iri": {
+                                              "type": "string"
+                                            },
+                                            "affiliations": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "object",
+                                                "unevaluatedProperties": false,
+                                                "properties": {
+                                                  "iri": {
+                                                    "type": "string"
+                                                  },
+                                                  "alternate_names": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "object",
+                                                      "unevaluatedProperties": false,
+                                                      "properties": {
+                                                        "lang": {
+                                                          "type": "object",
+                                                          "unevaluatedProperties": false,
+                                                          "properties": {
+                                                            "id": {
+                                                              "type": "string"
+                                                            },
+                                                            "@v": {
+                                                              "type": "string"
+                                                            },
+                                                            "title": {
+                                                              "type": "object",
+                                                              "additionalProperties": {
+                                                                "type": "string"
+                                                              }
+                                                            }
+                                                          }
+                                                        },
+                                                        "value": {
+                                                          "type": "string"
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "contact_points": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "object",
+                                                      "unevaluatedProperties": false,
+                                                      "properties": {
+                                                        "iri": {
+                                                          "type": "string"
+                                                        },
+                                                        "addresses": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "object",
+                                                            "unevaluatedProperties": false,
+                                                            "properties": {
+                                                              "iri": {
+                                                                "type": "string"
+                                                              },
+                                                              "address_areas": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "administrative_unit_level_1s": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "administrative_unit_level_2s": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "full_addresses": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "label": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "object",
+                                                                  "unevaluatedProperties": false,
+                                                                  "properties": {
+                                                                    "lang": {
+                                                                      "type": "object",
+                                                                      "unevaluatedProperties": false,
+                                                                      "properties": {
+                                                                        "id": {
+                                                                          "type": "string"
+                                                                        },
+                                                                        "@v": {
+                                                                          "type": "string"
+                                                                        },
+                                                                        "title": {
+                                                                          "type": "object",
+                                                                          "additionalProperties": {
+                                                                            "type": "string"
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "value": {
+                                                                      "type": "string"
+                                                                    }
+                                                                  }
+                                                                }
+                                                              },
+                                                              "locator_designators": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "locator_names": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "po_boxes": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "post_codes": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "post_names": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              },
+                                                              "thoroughfares": {
+                                                                "type": "array",
+                                                                "items": {
+                                                                  "type": "string"
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        },
+                                                        "data_boxes": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "emails": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "phones": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "identifiers": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "object",
+                                                      "unevaluatedProperties": false,
+                                                      "properties": {
+                                                        "iri": {
+                                                          "type": "string"
+                                                        },
+                                                        "value": {
+                                                          "type": "string"
+                                                        },
+                                                        "scheme": {
+                                                          "type": "object",
+                                                          "unevaluatedProperties": false,
+                                                          "properties": {
+                                                            "id": {
+                                                              "type": "string"
+                                                            },
+                                                            "@v": {
+                                                              "type": "string"
+                                                            },
+                                                            "title": {
+                                                              "type": "object",
+                                                              "additionalProperties": {
+                                                                "type": "string"
+                                                              }
+                                                            }
+                                                          }
+                                                        },
+                                                        "authorized": {
+                                                          "type": "boolean"
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "name": {
+                                                    "type": "string"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "contact_points": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "object",
+                                                "unevaluatedProperties": false,
+                                                "properties": {
+                                                  "iri": {
+                                                    "type": "string"
+                                                  },
+                                                  "addresses": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "object",
+                                                      "unevaluatedProperties": false,
+                                                      "properties": {
+                                                        "iri": {
+                                                          "type": "string"
+                                                        },
+                                                        "address_areas": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "administrative_unit_level_1s": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "administrative_unit_level_2s": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "full_addresses": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "label": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "object",
+                                                            "unevaluatedProperties": false,
+                                                            "properties": {
+                                                              "lang": {
+                                                                "type": "object",
+                                                                "unevaluatedProperties": false,
+                                                                "properties": {
+                                                                  "id": {
+                                                                    "type": "string"
+                                                                  },
+                                                                  "@v": {
+                                                                    "type": "string"
+                                                                  },
+                                                                  "title": {
+                                                                    "type": "object",
+                                                                    "additionalProperties": {
+                                                                      "type": "string"
+                                                                    }
+                                                                  }
+                                                                }
+                                                              },
+                                                              "value": {
+                                                                "type": "string"
+                                                              }
+                                                            }
+                                                          }
+                                                        },
+                                                        "locator_designators": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "locator_names": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "po_boxes": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "post_codes": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "post_names": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        },
+                                                        "thoroughfares": {
+                                                          "type": "array",
+                                                          "items": {
+                                                            "type": "string"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "data_boxes": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "string"
+                                                    }
+                                                  },
+                                                  "emails": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "string"
+                                                    }
+                                                  },
+                                                  "phones": {
+                                                    "type": "array",
+                                                    "items": {
+                                                      "type": "string"
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "family_names": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "string"
+                                              }
+                                            },
+                                            "given_names": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "string"
+                                              }
+                                            },
+                                            "identifiers": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "object",
+                                                "unevaluatedProperties": false,
+                                                "properties": {
+                                                  "iri": {
+                                                    "type": "string"
+                                                  },
+                                                  "value": {
+                                                    "type": "string"
+                                                  },
+                                                  "scheme": {
+                                                    "type": "object",
+                                                    "unevaluatedProperties": false,
+                                                    "properties": {
+                                                      "id": {
+                                                        "type": "string"
+                                                      },
+                                                      "@v": {
+                                                        "type": "string"
+                                                      },
+                                                      "title": {
+                                                        "type": "object",
+                                                        "additionalProperties": {
+                                                          "type": "string"
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "authorized": {
+                                                    "type": "boolean"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "name": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "role": {
+                                      "type": "object",
+                                      "unevaluatedProperties": false,
+                                      "properties": {
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "@v": {
+                                          "type": "string"
+                                        },
+                                        "title": {
+                                          "type": "object",
+                                          "additionalProperties": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "resource_relation_type": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "resource_type": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "resource_url": {
+                                "type": "string"
+                              },
+                              "time_references": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "unevaluatedProperties": false,
+                                  "properties": {
+                                    "temporal_representation": {
+                                      "type": "object",
+                                      "unevaluatedProperties": false,
+                                      "properties": {
+                                        "time_interval": {
+                                          "type": "object",
+                                          "unevaluatedProperties": false,
+                                          "properties": {
+                                            "iri": {
+                                              "type": "string"
+                                            },
+                                            "beginning": {
+                                              "type": "object",
+                                              "unevaluatedProperties": false,
+                                              "properties": {
+                                                "iri": {
+                                                  "type": "string"
+                                                },
+                                                "date_time": {
+                                                  "type": "string",
+                                                  "format": "date-time"
+                                                },
+                                                "date": {
+                                                  "type": "string",
+                                                  "format": "date"
+                                                }
+                                              }
+                                            },
+                                            "end": {
+                                              "type": "object",
+                                              "unevaluatedProperties": false,
+                                              "properties": {
+                                                "iri": {
+                                                  "type": "string"
+                                                },
+                                                "date_time": {
+                                                  "type": "string",
+                                                  "format": "date-time"
+                                                },
+                                                "date": {
+                                                  "type": "string",
+                                                  "format": "date"
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "time_instant": {
+                                          "type": "object",
+                                          "unevaluatedProperties": false,
+                                          "properties": {
+                                            "iri": {
+                                              "type": "string"
+                                            },
+                                            "date_time": {
+                                              "type": "string",
+                                              "format": "date-time"
+                                            },
+                                            "date": {
+                                              "type": "string",
+                                              "format": "date"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "date_type": {
+                                      "type": "object",
+                                      "unevaluatedProperties": false,
+                                      "properties": {
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "@v": {
+                                          "type": "string"
+                                        },
+                                        "title": {
+                                          "type": "object",
+                                          "additionalProperties": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "date_information": {
+                                      "type": "object",
+                                      "unevaluatedProperties": false,
+                                      "properties": {
+                                        "lang": {
+                                          "type": "object",
+                                          "unevaluatedProperties": false,
+                                          "properties": {
+                                            "id": {
+                                              "type": "string"
+                                            },
+                                            "@v": {
+                                              "type": "string"
+                                            },
+                                            "title": {
+                                              "type": "object",
+                                              "additionalProperties": {
+                                                "type": "string"
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "value": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "title": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "label": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "lang": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "value": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "description": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "lang": {
+                          "type": "object",
+                          "unevaluatedProperties": false,
+                          "properties": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "@v": {
+                              "type": "string"
+                            },
+                            "title": {
+                              "type": "object",
+                              "additionalProperties": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "value": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "documentations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "iri": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "lang": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "value": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "conforms_to_specifications": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "iri": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "lang": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "value": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "title": {
+                    "type": "string"
+                  }
+                }
+              },
+              "distribution_downloadable_file": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "iri": {
+                    "type": "string"
+                  },
+                  "access_urls": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "iri": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "lang": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "value": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "byte_size": {
+                    "type": "integer"
+                  },
+                  "checksum": {
+                    "type": "object",
+                    "unevaluatedProperties": false,
+                    "properties": {
+                      "iri": {
+                        "type": "string"
+                      },
+                      "algorithm": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "@v": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      },
+                      "checksum_value": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "conforms_to_schemas": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "iri": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "lang": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "value": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "download_urls": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "iri": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "lang": {
+                                "type": "object",
+                                "unevaluatedProperties": false,
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "@v": {
+                                    "type": "string"
+                                  },
+                                  "title": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "value": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "format": {
+                    "type": "object",
+                    "unevaluatedProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "@v": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "object",
+                        "additionalProperties": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "media_type": {
+                    "type": "object",
+                    "unevaluatedProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "@v": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "object",
+                        "additionalProperties": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "title": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "sizes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "formats": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "funding": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "funder": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "identifiers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "identifier": {
+                          "type": "string"
+                        },
+                        "scheme": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  }
+                }
+              },
+              "award": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  },
+                  "number": {
+                    "type": "string"
+                  },
+                  "identifiers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "identifier": {
+                          "type": "string"
+                        },
+                        "scheme": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "acronym": {
+                    "type": "string"
+                  },
+                  "program": {
+                    "type": "string"
+                  },
+                  "subjects": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "subject": {
+                          "type": "string"
+                        },
+                        "scheme": {
+                          "type": "string"
+                        },
+                        "props": {
+                          "type": "object",
+                          "additionalProperties": true
+                        }
+                      }
+                    }
+                  },
+                  "organizations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "scheme": {
+                          "type": "string"
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "organization": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "resource_type": {
+          "type": "object",
+          "unevaluatedProperties": false,
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "@v": {
+              "type": "string"
+            },
+            "title": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "@v": {
+                "type": "string"
+              },
+              "title": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "related_identifiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "identifier": {
+                "type": "string"
+              },
+              "scheme": {
+                "type": "string"
+              },
+              "relation_type": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "resource_type": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "related_resources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "publication_date": {
+                "type": "string",
+                "format": "date"
+              },
+              "title": {
+                "type": "string"
+              },
+              "publisher": {
+                "type": "string"
+              },
+              "additional_titles": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "lang": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "additional_descriptions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "description": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "lang": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "identifiers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "identifier": {
+                      "type": "string"
+                    },
+                    "scheme": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "locations": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "features": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "geometry": {
+                          "type": "object",
+                          "additionalProperties": true
+                        },
+                        "identifiers": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "identifier": {
+                                "type": "string"
+                              },
+                              "scheme": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "place": {
+                          "type": "string"
+                        },
+                        "description": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "creators": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "role": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "affiliations": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "identifiers": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "unevaluatedProperties": false,
+                              "properties": {
+                                "identifier": {
+                                  "type": "string"
+                                },
+                                "scheme": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "@v": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "person_or_org": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        },
+                        "given_name": {
+                          "type": "string"
+                        },
+                        "family_name": {
+                          "type": "string"
+                        },
+                        "identifiers": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "identifier": {
+                                "type": "string"
+                              },
+                              "scheme": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "contributors": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "role": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "affiliations": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "identifiers": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "unevaluatedProperties": false,
+                              "properties": {
+                                "identifier": {
+                                  "type": "string"
+                                },
+                                "scheme": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "@v": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "person_or_org": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        },
+                        "given_name": {
+                          "type": "string"
+                        },
+                        "family_name": {
+                          "type": "string"
+                        },
+                        "identifiers": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "identifier": {
+                                "type": "string"
+                              },
+                              "scheme": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "dates": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "type": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "description": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "subjects": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "subject": {
+                      "type": "string"
+                    },
+                    "identifiers": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "unevaluatedProperties": false,
+                        "properties": {
+                          "identifier": {
+                            "type": "string"
+                          },
+                          "scheme": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "@v": {
+                      "type": "string"
+                    },
+                    "scheme": {
+                      "type": "string"
+                    },
+                    "props": {
+                      "type": "object",
+                      "additionalProperties": true
+                    }
+                  }
+                }
+              },
+              "funding": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "funder": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "identifiers": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "identifier": {
+                                "type": "string"
+                              },
+                              "scheme": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "award": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "title": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "string"
+                          }
+                        },
+                        "number": {
+                          "type": "string"
+                        },
+                        "identifiers": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "identifier": {
+                                "type": "string"
+                              },
+                              "scheme": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "acronym": {
+                          "type": "string"
+                        },
+                        "program": {
+                          "type": "string"
+                        },
+                        "subjects": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "@v": {
+                                "type": "string"
+                              },
+                              "subject": {
+                                "type": "string"
+                              },
+                              "scheme": {
+                                "type": "string"
+                              },
+                              "props": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            }
+                          }
+                        },
+                        "organizations": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "unevaluatedProperties": false,
+                            "properties": {
+                              "scheme": {
+                                "type": "string"
+                              },
+                              "id": {
+                                "type": "string"
+                              },
+                              "organization": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "@v": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "rights": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "string"
+                      }
+                    },
+                    "description": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "string"
+                      }
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "props": {
+                      "type": "object",
+                      "unevaluatedProperties": false,
+                      "properties": {
+                        "url": {
+                          "type": "string"
+                        },
+                        "scheme": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "link": {
+                      "type": "string"
+                    },
+                    "@v": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "resource_type": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "languages": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "unevaluatedProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "@v": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "relation_type": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "@v": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "imported_from": {
+                "type": "string"
+              },
+              "iri": {
+                "type": "string"
+              },
+              "resource_url": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "rights": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "unevaluatedProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "title": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "description": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "icon": {
+                "type": "string"
+              },
+              "props": {
+                "type": "object",
+                "unevaluatedProperties": false,
+                "properties": {
+                  "url": {
+                    "type": "string"
+                  },
+                  "scheme": {
+                    "type": "string"
+                  }
+                }
+              },
+              "link": {
+                "type": "string"
+              },
+              "@v": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "unevaluatedProperties": false
+}

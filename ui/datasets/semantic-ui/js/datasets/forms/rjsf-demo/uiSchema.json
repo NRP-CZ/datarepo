@@ -1,0 +1,451 @@
+{
+  "files": {
+    "ui:label": false,
+    "enabled": {
+      "ui:title": "Record has files"
+    }
+  },
+  "metadata": {
+    "ui:label": false,
+    "title": {
+      "ui:title": "Title"
+    },
+    "description": {
+      "ui:title": "Description",
+      "ui:widget": "textarea",
+      "ui:options": {
+        "rows": 5
+      }
+    },
+    "additional_descriptions": {
+      "ui:title": "Additional descriptions",
+      "items": {
+        "description": {
+          "ui:title": "Description",
+          "ui:widget": "textarea"
+        },
+        "type": {
+          "ui:field": "vocabulary",
+          "ui:title": "Type",
+          "ui:options": {
+            "vocabulary": "descriptions.type"
+          }
+        },
+        "lang": {
+          "ui:field": "vocabulary",
+          "ui:title": "Language",
+          "ui:options": {
+            "vocabulary": "languages"
+          }
+        }
+      }
+    },
+    "resource_type": {
+      "ui:field": "vocabulary",
+      "ui:title": "Resource type",
+      "ui:options": {
+        "vocabulary": "resource_type"
+      }
+    },
+    "creators": {
+      "ui:field": "modalArray",
+      "ui:options": {
+        "icon": "user",
+        "addLabel": "Add creator",
+        "modalTitleAdd": "Add creator",
+        "modalTitleEdit": "Edit creator",
+        "itemLabel": [
+          "person_or_org.name",
+          "person_or_org.family_name",
+          "person_or_org.given_name"
+        ],
+        "itemLabelSeparator": ", ",
+        "itemDescription": [
+          "affiliations.name"
+        ],
+        "itemDescriptionSeparator": " · "
+      },
+      "ui:title": "Creators",
+      "items": {
+        "ui:order": [
+          "person_or_org",
+          "role",
+          "affiliations",
+          "*"
+        ],
+        "person_or_org": {
+          "ui:field": "personOrOrg",
+          "ui:title": "Person or organization"
+        },
+        "role": {
+          "ui:field": "hidden"
+        },
+        "affiliations": {
+          "ui:title": "Affiliations",
+          "items": {
+            "name": {
+              "ui:title": "Affiliation"
+            },
+            "identifiers": {
+              "ui:field": "hidden"
+            },
+            "id": {
+              "ui:field": "hidden"
+            },
+            "@v": {
+              "ui:field": "hidden"
+            }
+          }
+        }
+      }
+    },
+    "contributors": {
+      "ui:field": "modalArray",
+      "ui:options": {
+        "icon": "user",
+        "addLabel": "Add contributor",
+        "modalTitleAdd": "Add contributor",
+        "modalTitleEdit": "Edit contributor",
+        "itemLabel": [
+          "person_or_org.name",
+          "person_or_org.family_name",
+          "person_or_org.given_name"
+        ],
+        "itemLabelSeparator": ", ",
+        "itemDescription": [
+          "role.id",
+          "affiliations.name"
+        ],
+        "itemDescriptionSeparator": " · "
+      },
+      "ui:title": "Contributors",
+      "items": {
+        "ui:order": [
+          "person_or_org",
+          "role",
+          "affiliations",
+          "*"
+        ],
+        "person_or_org": {
+          "ui:field": "personOrOrg",
+          "ui:title": "Person or organization"
+        },
+        "role": {
+          "ui:field": "vocabulary",
+          "ui:title": "Role",
+          "ui:options": {
+            "vocabulary": "contributors.role"
+          }
+        },
+        "affiliations": {
+          "ui:title": "Affiliations",
+          "items": {
+            "name": {
+              "ui:title": "Affiliation"
+            },
+            "identifiers": {
+              "ui:field": "hidden"
+            },
+            "id": {
+              "ui:field": "hidden"
+            },
+            "@v": {
+              "ui:field": "hidden"
+            }
+          }
+        }
+      }
+    },
+    "publication_date": {
+      "ui:title": "Publication date"
+    },
+    "publisher": {
+      "ui:title": "Publisher"
+    },
+    "version": {
+      "ui:title": "Version"
+    },
+    "languages": {
+      "ui:field": "vocabulary",
+      "ui:title": "Languages",
+      "ui:options": {
+        "vocabulary": "languages"
+      }
+    },
+    "subjects": {
+      "ui:title": "Keywords and subjects",
+      "items": {
+        "subject": {
+          "ui:title": "Subject"
+        },
+        "identifiers": {
+          "ui:field": "hidden"
+        },
+        "id": {
+          "ui:field": "hidden"
+        },
+        "@v": {
+          "ui:field": "hidden"
+        },
+        "scheme": {
+          "ui:field": "hidden"
+        },
+        "props": {
+          "ui:field": "hidden"
+        }
+      }
+    },
+    "rights": {
+      "ui:field": "rights",
+      "ui:title": "Licenses"
+    },
+    "dates": {
+      "ui:title": "Dates",
+      "items": {
+        "date": {
+          "ui:title": "Date"
+        },
+        "type": {
+          "ui:field": "vocabulary",
+          "ui:title": "Type",
+          "ui:options": {
+            "vocabulary": "dates.type"
+          }
+        },
+        "description": {
+          "ui:title": "Description"
+        }
+      }
+    },
+    "funding": {
+      "ui:field": "modalArray",
+      "ui:options": {
+        "icon": "money bill alternate outline",
+        "addLabel": "Add award",
+        "modalTitleAdd": "Add award",
+        "modalTitleEdit": "Edit award",
+        "itemLabel": [
+          "funder.name"
+        ],
+        "itemLabelSeparator": ", ",
+        "itemDescription": [
+          "award.number",
+          "award.title",
+          "award.acronym"
+        ],
+        "itemDescriptionSeparator": " — "
+      },
+      "ui:title": "Funding",
+      "items": {
+        "funder": {
+          "ui:title": "Funder",
+          "name": {
+            "ui:title": "Name"
+          },
+          "identifiers": {
+            "ui:field": "hidden"
+          },
+          "id": {
+            "ui:field": "hidden"
+          },
+          "@v": {
+            "ui:field": "hidden"
+          }
+        },
+        "award": {
+          "ui:title": "Award",
+          "ui:order": [
+            "number",
+            "title",
+            "acronym",
+            "program",
+            "*"
+          ],
+          "number": {
+            "ui:title": "Number"
+          },
+          "title": {
+            "ui:field": "i18nText",
+            "ui:title": "Title"
+          },
+          "acronym": {
+            "ui:title": "Acronym"
+          },
+          "program": {
+            "ui:title": "Program"
+          },
+          "identifiers": {
+            "ui:field": "hidden"
+          },
+          "subjects": {
+            "ui:field": "hidden"
+          },
+          "organizations": {
+            "ui:field": "hidden"
+          },
+          "id": {
+            "ui:field": "hidden"
+          },
+          "@v": {
+            "ui:field": "hidden"
+          }
+        }
+      }
+    },
+    "identifiers": {
+      "ui:title": "Alternative identifiers",
+      "items": {
+        "identifier": {
+          "ui:title": "Identifier"
+        },
+        "scheme": {
+          "ui:field": "vocabulary",
+          "ui:title": "Scheme",
+          "ui:options": {
+            "vocabulary": "identifiers.scheme"
+          }
+        }
+      }
+    },
+    "related_resources": {
+      "ui:field": "modalArray",
+      "ui:options": {
+        "icon": "linkify",
+        "addLabel": "Add related work",
+        "modalTitleAdd": "Add related work",
+        "modalTitleEdit": "Edit related work",
+        "itemLabel": [
+          "title",
+          "identifiers.0.identifier"
+        ],
+        "itemLabelSeparator": " · ",
+        "itemDescription": [
+          "relation_type.id",
+          "resource_type.id",
+          "publication_date"
+        ],
+        "itemDescriptionSeparator": " · "
+      },
+      "ui:title": "Related works",
+      "items": {
+        "ui:order": [
+          "title",
+          "relation_type",
+          "resource_type",
+          "identifiers",
+          "publication_date",
+          "publisher",
+          "resource_url",
+          "*"
+        ],
+        "title": {
+          "ui:title": "Title"
+        },
+        "relation_type": {
+          "ui:field": "vocabulary",
+          "ui:title": "Relation type",
+          "ui:options": {
+            "vocabulary": "relation_type"
+          }
+        },
+        "resource_type": {
+          "ui:field": "vocabulary",
+          "ui:title": "Resource type",
+          "ui:options": {
+            "vocabulary": "resource_type"
+          }
+        },
+        "identifiers": {
+          "ui:title": "Identifiers",
+          "items": {
+            "identifier": {
+              "ui:title": "Identifier"
+            },
+            "scheme": {
+              "ui:field": "vocabulary",
+              "ui:title": "Scheme",
+              "ui:options": {
+                "vocabulary": "identifiers.scheme"
+              }
+            }
+          }
+        },
+        "publication_date": {
+          "ui:title": "Publication date"
+        },
+        "publisher": {
+          "ui:title": "Publisher"
+        },
+        "resource_url": {
+          "ui:title": "URL"
+        },
+        "additional_titles": {
+          "ui:field": "hidden"
+        },
+        "additional_descriptions": {
+          "ui:field": "hidden"
+        },
+        "locations": {
+          "ui:field": "hidden"
+        },
+        "creators": {
+          "ui:field": "hidden"
+        },
+        "contributors": {
+          "ui:field": "hidden"
+        },
+        "dates": {
+          "ui:field": "hidden"
+        },
+        "subjects": {
+          "ui:field": "hidden"
+        },
+        "funding": {
+          "ui:field": "hidden"
+        },
+        "rights": {
+          "ui:field": "hidden"
+        },
+        "languages": {
+          "ui:field": "hidden"
+        },
+        "imported_from": {
+          "ui:field": "hidden"
+        },
+        "iri": {
+          "ui:field": "hidden"
+        }
+      }
+    },
+    "locations": {
+      "ui:field": "locations",
+      "ui:title": "Geographic locations",
+      "ui:options": {
+        "identifiersVocabulary": "identifiers.scheme"
+      },
+      "features": {
+        "items": {
+          "place": {
+            "ui:title": "Name"
+          },
+          "description": {
+            "ui:title": "Description"
+          },
+          "geometry": {
+            "ui:title": "Geometry"
+          },
+          "identifiers": {
+            "items": {
+              "identifier": {
+                "ui:title": "Identifier"
+              },
+              "scheme": {
+                "ui:title": "Scheme"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
